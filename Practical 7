@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tribute to Homi J. Bhabha</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f9e79f, #a8e6cf, #d2b4de);
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            border: 3px solid #f4a261;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            background: #14213d;
+            color: #f9c74f;
+            padding: 15px;
+            border-radius: 10px;
+            border-bottom: 3px solid #e63946;
+        }
+        h1 {
+            color: #f9c74f;
+            margin: 0;
+            font-size: 2.4em;
+        }
+        h2 {
+            color: #14213d;
+            border-bottom: 2px solid #f4a261;
+            padding-bottom: 5px;
+        }
+        h3 {
+            color: #2a9d8f;
+            margin: 5px 0;
+        }
+        p {
+            line-height: 1.7;
+            color: #333;
+        }
+        .highlight {
+            background: #ffedd5;
+            padding: 5px 8px;
+            border-radius: 5px;
+            font-weight: bold;
+            color: #e63946;
+        }
+        ul {
+            margin-left: 20px;
+            line-height: 1.7;
+            color: #333;
+        }
+        ul li {
+            margin-bottom: 8px;
+        }
+        img {
+            display: block;
+            margin: 20px auto;
+            width: 260px;
+            border-radius: 12px;
+            border: 4px solid #f4a261;
+            box-shadow: 0 4px 15px rgba(244, 162, 97, 0.3);
+        }
+        .achievements {
+            margin-top: 25px;
+            padding: 15px;
+            background: #e3f2fd;
+            border-radius: 10px;
+            border: 2px solid #42a5f5;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #14213d;
+            background: #f9c74f;
+            padding: 10px;
+            border-radius: 10px;
+            border-top: 2px solid #e63946;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tribute to Dr. Homi J. Bhabha</h1>
+            <h3>Father of India’s Nuclear Programme</h3>
+        </header>
+
+        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.britannica.com%2F99%2F239499-050-00697180%2FHomi-Bhabha-Indian-physicist.jpg&f=1&nofb=1&ipt=d60d6c19cc1cb07d8dfa25092d9b209bcd6bc40d0c210b5af9571edbe924c302" alt="Portrait of Homi J. Bhabha">
+
+        <p>
+            <strong>Dr. Homi Jehangir Bhabha (1909–1966)</strong> was an Indian nuclear physicist who laid the foundation of India’s nuclear energy programme. He is widely regarded as the "father of the Indian nuclear programme" and played a key role in building India’s scientific institutions after independence.
+        </p>
+
+        <p>
+            Bhabha was closely connected with the <span class="highlight">Tata Institute of Fundamental Research (TIFR)</span> and the <span class="highlight">Bhabha Atomic Research Centre (BARC)</span>, both of which became pillars of advanced research in physics and nuclear technology in India.
+        </p>
+
+        <h2>Major Contributions</h2>
+        <ul>
+            <li>Founded the <span class="highlight">Tata Institute of Fundamental Research (TIFR)</span> in Mumbai (1945). </li>
+            <li>Established the <span class="highlight">Atomic Energy Commission</span> and served as its first chairman. </li>
+            <li>Played a central role in planning a long‑term nuclear power strategy for India. </li>
+            <li>Was a leading advocate for using nuclear energy for peaceful purposes and scientific development. </li>
+        </ul>
+
+        <div class="achievements">
+            <h2>Legacy and Recognition</h2>
+            <p>
+                Dr. Bhabha’s vision helped India become self‑reliant in nuclear research and technology. After his death in an air crash on 24 January 1966, the government renamed the <span class="highlight">Atomic Energy Establishment, Trombay</span> as the <span class="highlight">Bhabha Atomic Research Centre (BARC)</span> in his honour.
+            </p>
+            <p>
+                His life continues to inspire generations of students, scientists, and engineers in India who aim to build a strong foundation in science and technology.
+            </p>
+        </div>
+
+        <hr>
+
+        <footer>
+            <p>&copy; 2026 Tribute Page | Dr. Homi J. Bhabha</p>
+            <p>Created for educational purposes.</p>
+        </footer>
+    </div>
+</body>
+</html>

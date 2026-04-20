@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scholarship Application Form</title>
+</head>
+
+<body bgcolor="honeydew">
+
+<h2>Scholarship Application Form</h2>
+
+<form>
+
+<label>Enter Your First Name:</label><br>
+<input type="text"><br><br>
+
+<label>Enter Your Last Name:</label><br>
+<input type="text"><br><br>
+
+<label>Enter Your Mobile Number:</label><br>
+<input type="number"><br><br>
+
+<label>Enter Your Email:</label><br>
+<input type="email"><br><br>
+
+<label>Enter Your Age:</label><br>
+<input type="number"><br><br>
+
+<label>Create Password:</label><br>
+<input type="password"><br><br>
+
+<label>Select Gender:</label><br>
+<input type="radio" name="gender"> Male<br>
+<input type="radio" name="gender"> Female<br>
+<input type="radio" name="gender"> Other<br><br>
+
+<label>Select Course Applied For:</label><br>
+<select>
+    <option>BCA</option>
+    <option>BBA</option>
+    <option>B.Tech</option>
+    <option>B.Sc</option>
+    <option>MCA</option>
+</select>
+
+<br><br>
+
+<label>Select Skills:</label><br>
+<input type="checkbox"> Python<br>
+<input type="checkbox"> C<br>
+<input type="checkbox"> C++<br>
+<input type="checkbox"> Java<br>
+<input type="checkbox"> Web Design<br><br>
+
+<label>Select Your Academic Grade:</label><br>
+<select>
+    <option>Above 90%</option>
+    <option>80% - 90%</option>
+    <option>70% - 80%</option>
+    <option>60% - 70%</option>
+</select>
+
+<br><br>
+
+<label>Upload Your Documents:</label><br>
+<input type="file"><br><br>
+
+<input type="submit" value="Apply">
+<input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

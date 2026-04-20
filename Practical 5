@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Resume</title>
+</head>
+
+<body>
+<h1> My resume </h1>
+<nav>
+<a href = "#about" > About </a>
+<a href = "#skills"> Skills</a>
+<a href = "#education">Education</a>
+</nav>
+<hr>
+
+
+    <section id="about">
+    <h2> About Me </h2>
+
+    <img src = "/home/twinkle/Pictures/Screenshots/Pfp.avif"width = "120">
+        <p> Name: Twinkle Pawar</p>
+        <p>Email: <a href="mailto:twinklep.cse25@sbjit.edu.in">twinklep.cse25@sbjit.edu.in</a></p>
+        <p>I am a dedicated web developer with a great knowledge of HTML and programming.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>C++</li>
+            <li>Web Designing</li>
+        </ul>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>Course</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech</td>
+                <td>2024</td>
+            </tr>
+
+            <tr>
+                <td>12th</td>
+                <td>2023</td>
+            </tr>
+        </table>
+
+    </section>
+
+</body>
+</html>
